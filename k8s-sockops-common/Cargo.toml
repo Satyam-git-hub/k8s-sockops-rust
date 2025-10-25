@@ -1,0 +1,11 @@
+[package]
+name = "k8s-sockops-common"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aya = { version = "0.13", optional = true }
+
+[features]
+default = []
+user = ["aya"]

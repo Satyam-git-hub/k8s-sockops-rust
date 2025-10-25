@@ -1,0 +1,13 @@
+[workspace]
+members = ["k8s-sockops", "k8s-sockops-ebpf", "k8s-sockops-common"]
+resolver = "2"
+
+[workspace.dependencies]
+aya = { version = "0.12", features = ["async_tokio"] }
+aya-log = "0.2"
+k8s-sockops-common = { path = "./k8s-sockops-common" }
+
+[profile.release]
+lto = true
+opt-level = 3
+codegen-units = 1
